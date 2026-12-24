@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-porcelain: #FCF9F4;
+  --color-linen: #F3ECE1;
+  --color-champagne: #E8DCCB;
+  --color-espresso: #231712;
+  --color-cocoa: #4A352A;
+  --color-caramel: #B97335;
+  --color-caramel-dark: #965923;
+  --color-berry: #8F434C;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FCF9F4;
+    color: #231712;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #FCF9F4;
+    color: #231712;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #B97335;
+    color: #FCF9F4;
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.font-body {
+  font-family: var(--font-sans);
+}
+
+.atelier-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(185, 115, 53, 0.45) 50%,
+    transparent 100%
+  );
+  height: 1px;
+}
+
+.patisserie-card-shadow {
+  box-shadow:
+    0 1px 2px rgba(35, 23, 18, 0.04),
+    0 12px 32px -12px rgba(35, 23, 18, 0.08);
+}
+
+.patisserie-ticket-shadow {
+  box-shadow:
+    0 2px 6px rgba(35, 23, 18, 0.06),
+    0 24px 48px -16px rgba(35, 23, 18, 0.14);
+}

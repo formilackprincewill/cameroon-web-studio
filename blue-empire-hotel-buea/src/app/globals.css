@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-sapphire: #0C1829;
+  --color-sapphire-deep: #07101D;
+  --color-sapphire-light: #152741;
+  --color-cream: #F7F5F0;
+  --color-alabaster: #EFECE5;
+  --color-gold: #C69B4B;
+  --color-gold-light: #DFBE7B;
+  --color-gold-dark: #9D762D;
+  --color-teal: #1E5F74;
+  --color-teal-light: #2B7A94;
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  --sapphire: #0C1829;
+  --sapphire-deep: #07101D;
+  --cream: #F7F5F0;
+  --alabaster: #EFECE5;
+  --gold: #C69B4B;
+  --teal: #1E5F74;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--cream);
+  color: var(--sapphire);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--cream);
+  color: var(--sapphire);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.font-body {
+  font-family: var(--font-sans);
+}
+
+/* Subtle champagne hairline glow */
+.gold-rule {
+  background: linear-gradient(
+    90deg,
+    rgba(198, 155, 75, 0) 0%,
+    rgba(198, 155, 75, 0.7) 50%,
+    rgba(198, 155, 75, 0) 100%
+  );
+}
+
+/* Subtle sapphire mesh texture for editorial dark bands */
+.sapphire-editorial-bg {
+  background-color: #0C1829;
+  background-image:
+    radial-gradient(circle at 18% 15%, rgba(30, 95, 116, 0.28), transparent 48%),
+    radial-gradient(circle at 86% 80%, rgba(198, 155, 75, 0.14), transparent 44%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFECE5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B8B0A0;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8D8372;
+}

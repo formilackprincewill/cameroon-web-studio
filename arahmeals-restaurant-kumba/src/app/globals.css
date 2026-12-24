@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF6EF;
+  --color-ivory-deep: #F2E9DB;
+  --color-ivory-border: #E5D7C3;
+  --color-terracotta: #B84A27;
+  --color-terracotta-dark: #94391B;
+  --color-terracotta-soft: #F9EAE3;
+  --color-emerald-manyu: #1E3D2F;
+  --color-emerald-deep: #142B20;
+  --color-emerald-soft: #E5EFE9;
+  --color-cocoa: #1D1612;
+  --color-cocoa-muted: #5C4D43;
+  --color-amber-plantain: #D4943A;
+  --color-amber-soft: #FDF3E1;
+
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF6EF;
+    color: #1D1612;
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #FAF6EF;
+    color: #1D1612;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #B84A27;
+    color: #FAF6EF;
+  }
+}
+
+.font-editorial {
+  font-family: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+}
+
+.font-body {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+/* Subtle editorial paper weave texture */
+.bg-parchment-grain {
+  background-color: #FAF6EF;
+  background-image: radial-gradient(rgba(29, 22, 18, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Rich warm editorial glass */
+.glass-ivory {
+  background-color: rgba(250, 246, 239, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Subtle scrollbar polish */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F2E9DB;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9B7A2;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B84A27;
+}
