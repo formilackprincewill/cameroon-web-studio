@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #faf7f2;
+  --color-sand: #f2ece3;
+  --color-sand-deep: #e4dad0;
+  --color-espresso: #1f1916;
+  --color-espresso-soft: #4e433c;
+  --color-espresso-muted: #786a61;
+  --color-bronze: #a97452;
+  --color-bronze-dark: #8b5d3f;
+  --color-bronze-light: #d7b8a3;
+  --color-sage: #5c6e63;
+  --color-sage-light: #e8eeea;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #faf7f2;
+  color: #1f1916;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #faf7f2;
+  color: #1f1916;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+::selection {
+  background-color: #a97452;
+  color: #faf7f2;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}

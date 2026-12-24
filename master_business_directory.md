@@ -1,0 +1,83 @@
+# Cameroon Web Studio — Master Business Directory (Buea, Kumba & Douala)
+
+**Total Verified Prospects:** 43+ active local businesses with **no standalone website** or **broken/free-subdomain websites**.  
+**Execution Cadence:** Built, tested, and deployed in parallel batches of **3 businesses at a time** (1 Buea, 1 Kumba, 1 Douala).
+
+---
+
+## Batch 1 — IN PROGRESS (Top 3 Highest-Converting Leads)
+
+| # | City | Business Name | Category | Verified Contact (Phone / WhatsApp / Email) | Current Web Gap | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 1 | **Buea** | **Miya Beauty Salon & Spa** | Upscale Day Spa & Salon | WhatsApp: `+237 6 82 32 63 06` · Alt: `+237 6 71 20 49 34` · Email: `miyabeautyspa@gmail.com` | Zero website (directories only) | 75,000 – 150,000 XAF |
+| 2 | **Kumba** | **Mac Penny Hotel** | Mid-Range Hotel (5 Room Tiers) | WhatsApp: `+237 6 75 34 56 20` · Call: `+237 6 79 69 63 46` / `+237 6 76 19 56 21` · Email: `esimannie@gmail.com` | Zero website (directories only) | 100,000 – 200,000 XAF |
+| 3 | **Douala** | **Résidence Tiffany** | Luxury Furnished Apartments (Makepe) | WhatsApp CM: `+237 6 74 88 09 27` / `+237 6 77 96 64 55` · France Diaspora: `+33 6 71 73 92 39` | Free Wix subdomain (`residencetiffany3.wixsite.com/...`) | 150,000 – 300,000 XAF |
+
+---
+
+## Batch 2 — QUEUED NEXT (High-Ticket & Verified Multi-Channel)
+
+| # | City | Business Name | Category | Verified Contact | Current Web Gap |
+|---|---|---|---|---|---|
+| 4 | **Buea** | **Blue Empire Hotel** | 3-Star Hotel, Pool & Rooftop Bar (40 rooms) | `+237 6 79 98 51 92` / `+237 6 80 32 77 91` / `+237 6 80 04 22 18` | Zero standalone website (OTAs only — losing 15–20% commissions) |
+| 5 | **Kumba** | **Arahmeals Restaurant** | Cultural Cuisine, Catering & Delivery (4.8★) | WhatsApp: `+237 6 79 88 07 05` · Call: `+237 6 51 71 05 01` · Email: `arahmeals@gmail.com` | Facebook/IG only (`@arahmeals`) |
+| 6 | **Douala** | **Caramel Artisan Pâtissier** | Artisanal French Patisserie & Catering (Bonapriso) | WhatsApp: `+237 6 97 54 63 42` · Landline: `+237 233 42 12 21` | Facebook-only (`Caramel.Artisan.Patissier`) |
+
+---
+
+## Batch 3 — QUEUED (Broken Websites & High-Value Medical/Fitness)
+
+| # | City | Business Name | Category | Verified Contact | Current Web Gap |
+|---|---|---|---|---|---|
+| 7 | **Buea** | **Eta Palace Hotel (EPH)** | 3-Star Hotel & 250-Seat Conference Hall | `+237 6 73 22 37 27` / `+237 6 78 44 67 06` · Email: `etapalacehotel@ymail.com` | Broken domain (`etapalacehotel.com` down) |
+| 8 | **Kumba** | **Ejed Medical Foundation (Clinic & EHIMBS)** | Private Clinic & MINESUP HND Institute | `+237 6 77 75 35 70` / `+237 6 51 27 71 15` · Email: `ejedmedical@gmail.com` | Facebook & outdated WordPress.com blog |
+| 9 | **Douala** | **Mega Gym Fitness** | Premium Technogym Club & 2 Hammams (Bonamoussadi) | `+237 6 91 30 00 00` (Founder: Clauvis Kontcheu Mofang) | Free Odoo subdomain (`megagymfitness.odoo.com`) |
+
+---
+
+## Complete Backlog by City
+
+### Buea (Remaining 12 Verified Leads)
+10. **Rovie Estates (Apart Hotel)** — Molyko (Behind Police Station) · `+237 6 77 13 63 30` / `changmonjah@yahoo.fr` · Broken domain (`rovieestates.com` down) · 4.3★
+11. **Network Restaurant & Lounge** — Chief Street, Molyko · `+237 6 73 65 45 54` / `+237 6 74 81 92 35` · QR menu only, no website · 4.6★
+12. **Capitol Hotel Residence** — Clerks Quarters · `+237 6 75 22 68 82` / `capitolhotelbuea@yahoo.com` · Directories only
+13. **Klass Chill** — Malingo Street, Molyko · `+237 6 53 23 85 44` / `+237 6 54 85 50 07` · Linktree/Facebook only · 4.6–4.7★
+14. **St. Pius Dental Clinic** — Mayor's Street, Molyko · `+237 6 72 52 66 86` / `snkafuarnold11@gmail.com` · Directories only
+15. **Midas Touch Optic Center** — Malingo Street, Molyko · `+237 6 78 90 89 62` · Directories only
+16. **Banaah Beauty Lounge** — Opposite Eta Palace Hotel, Molyko · `+237 6 55 75 24 59` · Directories only
+17. **LA CENA Restaurant & Lounge** — Near Total Energies, Molyko · `+237 6 76 28 32 47` · Facebook/directories only
+18. **Pharmacie Mount Zion** — Opposite Eta Palace Hotel, Molyko · `+237 6 77 16 88 28` (Dr. Ottu Ayuk Samuel) · Directories only
+19. **Dolly Fast Food** — Malingo Street, Molyko · `+237 6 78 14 06 82` · Inactive legacy domain (`dollyfastfood.com`) · 4.5★
+20. **C$K Pastries** — Molyko · `+237 6 83 78 40 27` · Facebook/IG only
+21. **Kays Beauty Spa** — Checkpoint Molyko · `+237 6 82 13 11 37` · YòMboa directory only
+
+### Kumba (Remaining 15 Verified Leads)
+22. **Ngassa Supermarket** — Sonac Street · WhatsApp: `+237 6 79 95 39 00` · Call: `+237 6 70 84 21 55` · Email: `supermarketngassa@gmail.com` · Facebook-only (Supermarket + Bakery + Restaurant + Catering)
+23. **Green Light Enterprise** — St. Anthony Business Center, Buea Road · `+237 6 74 00 23 02` · `greenlightenterprise943@gmail.com` · No website (Real estate, rentals, events)
+24. **Marcklords Hotel** — Sonac Street · `+237 6 71 44 88 78` · No website (Hotel, cabaret lounge, conference hall)
+25. **Elongo Gardens Hotel & Resort** — Alaska Street · `+237 6 78 78 59 69` · Unreliable/fluctuating legacy domain (`elongoresort.com`) · 4.1★ (100+ reviews)
+26. **Charvic Luxury Hotel** — Buea Road · `charvicluxuryhotel@gmail.com` · No website (Pools, spa, VIP suites) · 4.0★
+27. **Rising Star Academy** — Barombi-Kang, Buea Road · `+237 6 77 75 91 49` · Inactive domain (`risaacademy.org`)
+28. **Garden Park Restaurant** — Beside Post Office, Kumba Town · `+237 6 74 78 85 11` · No website
+29. **Platinum Snack Bar & VIP Lounge** — Sata / Tavern Street · `+237 6 54 72 48 51` · Facebook-only
+30. **Kanton Hotel (K-Town Hotel)** — Central Kumba Town · `+237 6 77 68 30 78` · No website (90+ reviews)
+31. **Pharmacie Fiango** — Bai Bikom, Fiango · `+237 6 77 77 78 84` · No website
+32. **Kumba Foods and Services Ltd** — Kumba · `+237 6 93 44 40 44` · `kumbafs@protonmail.com` · Facebook-only
+33. **TFC Restaurant & Bar Kosala** — Kosala 3, Pa Mbunda Junction · `+237 6 75 12 60 64` · No website
+34. **Central Pharmacy Kumba** — BP 215 · `+237 6 74 38 80 94` · No website
+35. **Kumba City Pharmacy** — Near HTTTC Baduma · `+237 2 33 35 45 82` · No website
+36. **Shamrock Hotel** — Kumba · `+237 6 81 13 49 63` · No website
+
+### Douala (Remaining 12 Verified Leads)
+37. **L'Ethnic Restaurant** — Ave de l'Indépendance, Bonapriso · `+237 6 58 03 83 79` / `+237 6 71 25 91 54` · No website · 4.3★
+38. **Le Glacier Moderne (LGM)** — Akwa / Bonapriso / Bonamoussadi · `+237 6 96 75 15 75` / `+237 6 80 00 07 00` · No centralized website
+39. **Restaurant Le Paradise** — 520 Rue Tokoto, Bonapriso · `+237 6 96 56 41 84` / `+237 6 75 60 28 88` · Facebook-only
+40. **Chill and Grill Douala** — Bonamoussadi · `+237 6 59 02 10 97` · No website
+41. **Hôtel La Principauté Bonapriso** — Rue Koloko, Bonapriso · `+237 6 50 23 57 70` · OTA-only (no direct website) · 3.9★
+42. **Cabinet Dentaire d'Akwa (Dr Tatiana Tayou)** — 62 Rue Boué de Lapeyrère, Akwa · `+237 6 98 45 18 58` · No website · 4.7★
+43. **Cabinet Dentaire Dr Myriam Masso** — Bonanjo · `+237 6 97 53 37 61` · `cdmasso@yahoo.fr` · No website
+44. **Polyclinique du Rond-Point Maetur** — Rond-Point Maetur, Bonamoussadi · `+237 6 99 68 15 33` · `polycliniquedurondpoint@yahoo.fr` · No website (24/7 multidisciplinary clinic)
+45. **Reine Blanche Officiel** — Avenue King Akwa, Akwa · `+237 6 99 60 59 29` · Facebook/IG only (Spa + Training + Cosmetics)
+46. **BOON Med Spa** — Rue Tokoto, Bonapriso · `+237 6 97 80 76 54` · Social/directories only · 4.4★
+47. **Gracia's Auto** — Ave de l'Indépendance, Bonapriso · `+237 6 78 03 92 41` · Directory-only (Car rental & chauffeur)
+48. **Concept Immobilier & Design** — 443 Rue Dominique Savio, Bonapriso · `+237 6 95 00 35 95` · `infosconceptdesign@gmail.com` · Directory-only (MINHDU registered)

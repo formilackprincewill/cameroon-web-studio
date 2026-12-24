@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-alabaster: #F8F6F1;
+  --color-parchment: #EFECE4;
+  --color-obsidian: #181512;
+  --color-obsidian-soft: #241F1B;
+  --color-gold: #B8873A;
+  --color-gold-light: #D4A95E;
+  --color-gold-dark: #976C29;
+  --color-forest: #243B32;
+  --color-forest-light: #315044;
+
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F8F6F1;
+  color: #181512;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F8F6F1;
+  color: #181512;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.font-body {
+  font-family: var(--font-sans);
+}
+
+/* Custom subtle scrollbars & focus polish */
+::selection {
+  background-color: #B8873A;
+  color: #F8F6F1;
+}
+
+@keyframes subtleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: subtleFadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
