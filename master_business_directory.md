@@ -5,23 +5,23 @@
 
 ---
 
-## Batch 1 — IN PROGRESS (Top 3 Highest-Converting Leads)
+## Batch 1 — LIVE ON VERCEL (3/3 Deployed & Verified)
 
-| # | City | Business Name | Category | Verified Contact (Phone / WhatsApp / Email) | Current Web Gap | Est. Package Value (XAF) |
+| # | City | Business Name | Category | Verified Contact (Phone / WhatsApp / Email) | Live Production URL | Est. Package Value (XAF) |
 |---|---|---|---|---|---|---|
-| 1 | **Buea** | **Miya Beauty Salon & Spa** | Upscale Day Spa & Salon | WhatsApp: `+237 6 82 32 63 06` · Alt: `+237 6 71 20 49 34` · Email: `miyabeautyspa@gmail.com` | Zero website (directories only) | 75,000 – 150,000 XAF |
-| 2 | **Kumba** | **Mac Penny Hotel** | Mid-Range Hotel (5 Room Tiers) | WhatsApp: `+237 6 75 34 56 20` · Call: `+237 6 79 69 63 46` / `+237 6 76 19 56 21` · Email: `esimannie@gmail.com` | Zero website (directories only) | 100,000 – 200,000 XAF |
-| 3 | **Douala** | **Résidence Tiffany** | Luxury Furnished Apartments (Makepe) | WhatsApp CM: `+237 6 74 88 09 27` / `+237 6 77 96 64 55` · France Diaspora: `+33 6 71 73 92 39` | Free Wix subdomain (`residencetiffany3.wixsite.com/...`) | 150,000 – 300,000 XAF |
+| 1 | **Buea** | **Miya Beauty Salon & Spa** | Upscale Day Spa & Salon | WhatsApp: `+237 6 82 32 63 06` · Email: `miyabeautyspa@gmail.com` | https://miya-beauty-spa-buea.vercel.app | 75,000 – 150,000 XAF |
+| 2 | **Kumba** | **Mac Penny Hotel** | Mid-Range Hotel (5 Room Tiers) | WhatsApp: `+237 6 75 34 56 20` · Email: `esimannie@gmail.com` | https://mac-penny-hotel-kumba.vercel.app | 100,000 – 200,000 XAF |
+| 3 | **Douala** | **Résidence Tiffany** | Luxury Furnished Apartments (Makepe) | WhatsApp CM: `+237 6 74 88 09 27` · FR: `+33 6 71 73 92 39` | https://residence-tiffany-douala.vercel.app | 150,000 – 300,000 XAF |
 
 ---
 
-## Batch 2 — QUEUED NEXT (High-Ticket & Verified Multi-Channel)
+## Batch 2 — LIVE ON VERCEL (3/3 Deployed & Verified)
 
-| # | City | Business Name | Category | Verified Contact | Current Web Gap |
-|---|---|---|---|---|---|
-| 4 | **Buea** | **Blue Empire Hotel** | 3-Star Hotel, Pool & Rooftop Bar (40 rooms) | `+237 6 79 98 51 92` / `+237 6 80 32 77 91` / `+237 6 80 04 22 18` | Zero standalone website (OTAs only — losing 15–20% commissions) |
-| 5 | **Kumba** | **Arahmeals Restaurant** | Cultural Cuisine, Catering & Delivery (4.8★) | WhatsApp: `+237 6 79 88 07 05` · Call: `+237 6 51 71 05 01` · Email: `arahmeals@gmail.com` | Facebook/IG only (`@arahmeals`) |
-| 6 | **Douala** | **Caramel Artisan Pâtissier** | Artisanal French Patisserie & Catering (Bonapriso) | WhatsApp: `+237 6 97 54 63 42` · Landline: `+237 233 42 12 21` | Facebook-only (`Caramel.Artisan.Patissier`) |
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 4 | **Buea** | **Blue Empire Hotel** | 3-Star Hotel, Pool & Rooftop Bar (40 rooms) | WhatsApp: `+237 6 79 98 51 92` / `+237 6 80 32 77 91` | https://blue-empire-hotel-buea.vercel.app | 150,000 – 250,000 XAF |
+| 5 | **Kumba** | **Arahmeals Restaurant** | Cultural Cuisine, Catering & Delivery (4.8★) | WhatsApp: `+237 6 79 88 07 05` · Email: `arahmeals@gmail.com` | https://arahmeals-restaurant-kumba.vercel.app | 65,000 – 100,000 XAF |
+| 6 | **Douala** | **Caramel Artisan Pâtissier** | Artisanal French Patisserie & Catering (Bonapriso) | WhatsApp: `+237 6 97 54 63 42` · Landline: `+237 233 42 12 21` | https://caramel-patisserie-douala.vercel.app | 150,000 – 250,000 XAF |
 
 ---
 

@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0B0C0E;
+  --color-carbon: #14161A;
+  --color-graphite: #1B1E24;
+  --color-gold: #D4A44A;
+  --color-gold-light: #E8C57B;
+  --color-gold-deep: #A67B2E;
+  --color-titanium: #F6F7F9;
+  --color-silver: #A5ACB8;
+  --color-slate-border: #262A32;
+
+  --font-display: "Oswald", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #0B0C0E;
+  --surface-carbon: #14161A;
+  --accent-gold: #D4A44A;
+  --text-titanium: #F6F7F9;
+  --border-slate: #262A32;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0B0C0E;
+  color: #F6F7F9;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  background-color: #0B0C0E;
+  color: #F6F7F9;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: "Oswald", ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background-color: rgba(212, 164, 74, 0.3);
+  color: #F6F7F9;
+}
+
+/* Architectural hairline gold divider */
+.gold-hairline {
+  background: linear-gradient(
+    90deg,
+    rgba(212, 164, 74, 0) 0%,
+    rgba(212, 164, 74, 0.55) 50%,
+    rgba(212, 164, 74, 0) 100%
+  );
+}
+
+/* Subtle luxury card ambient elevation */
+.club-card {
+  background: linear-gradient(180deg, rgba(22, 25, 31, 0.94) 0%, rgba(16, 18, 22, 0.98) 100%);
+  border: 1px solid #262A32;
+  transition: border-color 220ms ease, transform 220ms ease, box-shadow 220ms ease;
+}
+
+.club-card:hover {
+  border-color: rgba(212, 164, 74, 0.42);
+}
+
+/* Subtle Moroccan geometric pattern for Hammam Sanctuary */
+.hammam-pattern {
+  background-image: radial-gradient(
+      circle at 20% 20%,
+      rgba(212, 164, 74, 0.16) 0%,
+      transparent 48%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(166, 123, 46, 0.14) 0%,
+      transparent 52%
+    ),
+    repeating-linear-gradient(
+      45deg,
+      rgba(212, 164, 74, 0.04) 0px,
+      rgba(212, 164, 74, 0.04) 1px,
+      transparent 1px,
+      transparent 22px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(212, 164, 74, 0.04) 0px,
+      rgba(212, 164, 74, 0.04) 1px,
+      transparent 1px,
+      transparent 22px
+    );
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0C0E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262A32;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4A44A;
+}
+
+/* Dark date picker indicator styling */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.85) sepia(0.35) saturate(2.5) hue-rotate(5deg);
+  cursor: pointer;
+}
