@@ -45,6 +45,26 @@
 
 ---
 
+## Batch 5 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 13 | **Buea** | **Capitol Hotel Residence** | Clerks Quarters Hotel, Cameroonian Kitchen & Banquet | WhatsApp: `+237 6 75 22 68 82` · Email: `capitolhotelbuea@yahoo.com` | https://capitol-hotel-buea.vercel.app | 120,000 XAF |
+| 14 | **Kumba** | **Elongo Gardens Hotel & Resort** | 4.1★ Resort, Pool, Tennis & Wedding Hall | WhatsApp: `+237 6 78 78 59 69` | https://elongo-gardens-kumba.vercel.app | 150,000 XAF |
+| 15 | **Douala** | **Polyclinique du Rond-Point Maetur** | 24/7 Multidisciplinary Clinic (8 Insurances) | WhatsApp: `+237 6 99 68 15 33` · Email: `polycliniquedurondpoint@yahoo.fr` | https://polyclinique-maetur-douala.vercel.app | 200,000 XAF |
+
+---
+
+## Batch 6 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 16 | **Buea** | **Network Restaurant & Lounge** | 4.6★ Charcoal BBQ, Grills & VIP Lounge (Molyko) | WhatsApp: `+237 6 73 65 45 54` | https://network-lounge-buea.vercel.app | 85,000 XAF |
+| 17 | **Kumba** | **Green Light Enterprise** | Real Estate, Rentals, Events & Sanitation | WhatsApp: `+237 6 74 00 23 02` · Email: `greenlightenterprise943@gmail.com` | https://green-light-kumba.vercel.app | 100,000 XAF |
+| 18 | **Douala** | **Concept Immobilier & Design** | MINHDU Real Estate & Architectural Design (Bonapriso) | WhatsApp: `+237 6 95 00 35 95` · Email: `infosconceptdesign@gmail.com` | https://concept-immobilier-douala.vercel.app | 200,000 XAF |
+
+---
+
 ## Complete Backlog by City
 
 ### Buea (Remaining 12 Verified Leads)
