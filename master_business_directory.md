@@ -65,6 +65,26 @@
 
 ---
 
+## Batch 7 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 19 | **Buea** | **St. Pius Dental Clinic** | Private Dental Clinic (Mayor's Street, Molyko) | WhatsApp: `+237 6 75 45 55 99` · Email: `snkafuarnold11@gmail.com` | https://st-pius-dental-buea.vercel.app | 100,000 XAF |
+| 20 | **Kumba** | **Charvic Luxury Hotel** | 4.0★ Luxury Hotel, Pools, Spa & VIP Suites | Email: `charvicluxuryhotel@gmail.com` | https://charvic-hotel-kumba.vercel.app | 150,000 XAF |
+| 21 | **Douala** | **Cabinet Dentaire Dr Myriam Masso** | Executive Dental Clinic (Bonanjo) | WhatsApp: `+237 6 97 53 37 61` · Email: `cdmasso@yahoo.fr` | https://cabinet-masso-douala.vercel.app | 150,000 XAF |
+
+---
+
+## Batch 8 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 22 | **Buea** | **Klass Chill** | 4.7★ Grill, Cocktail Bar, VR & Karaoke (Molyko) | WhatsApp: `+237 6 53 23 85 44` | https://klass-chill-buea.vercel.app | 85,000 XAF |
+| 23 | **Kumba** | **Marcklords Hotel** | Central Hotel, Elevator, Cabaret & Conference Hall | WhatsApp: `+237 6 71 44 88 78` | https://marcklords-hotel-kumba.vercel.app | 120,000 XAF |
+| 24 | **Douala** | **Hôtel La Principauté Bonapriso** | 3.9★ Boutique Hotel near Douala Airport (DLA) | WhatsApp: `+237 6 50 23 57 70` | https://hotel-principaute-douala.vercel.app | 150,000 XAF |
+
+---
+
 ## Complete Backlog by City
 
 ### Buea (Remaining 12 Verified Leads)
