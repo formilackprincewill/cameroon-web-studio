@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #101914;
+  --color-obsidian-soft: #15221B;
+  --color-emerald-botanical: #1C3D2E;
+  --color-emerald-deep: #142B20;
+  --color-ember: #D9933C;
+  --color-ember-light: #E7AE62;
+  --color-cream: #F6F3EC;
+  --color-cream-muted: #C9C3B6;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #101914;
+  color: #F6F3EC;
+}
+
+h1,
+h2,
+h3,
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Custom subtle twilight glow & scrollbars */
+.ember-glow {
+  box-shadow: 0 0 42px -12px rgba(217, 147, 60, 0.35);
+}
+
+.botanical-card {
+  background: linear-gradient(
+    145deg,
+    rgba(28, 61, 46, 0.36) 0%,
+    rgba(16, 25, 20, 0.88) 100%
+  );
+  border: 1px solid rgba(246, 243, 236, 0.09);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101914;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1C3D2E;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D9933C;
+}
