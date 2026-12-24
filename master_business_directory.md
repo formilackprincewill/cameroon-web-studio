@@ -25,13 +25,13 @@
 
 ---
 
-## Batch 3 — QUEUED (Broken Websites & High-Value Medical/Fitness)
+## Batch 3 — LIVE ON VERCEL (3/3 Deployed & Verified)
 
-| # | City | Business Name | Category | Verified Contact | Current Web Gap |
-|---|---|---|---|---|---|
-| 7 | **Buea** | **Eta Palace Hotel (EPH)** | 3-Star Hotel & 250-Seat Conference Hall | `+237 6 73 22 37 27` / `+237 6 78 44 67 06` · Email: `etapalacehotel@ymail.com` | Broken domain (`etapalacehotel.com` down) |
-| 8 | **Kumba** | **Ejed Medical Foundation (Clinic & EHIMBS)** | Private Clinic & MINESUP HND Institute | `+237 6 77 75 35 70` / `+237 6 51 27 71 15` · Email: `ejedmedical@gmail.com` | Facebook & outdated WordPress.com blog |
-| 9 | **Douala** | **Mega Gym Fitness** | Premium Technogym Club & 2 Hammams (Bonamoussadi) | `+237 6 91 30 00 00` (Founder: Clauvis Kontcheu Mofang) | Free Odoo subdomain (`megagymfitness.odoo.com`) |
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 7 | **Buea** | **Eta Palace Hotel (EPH)** | 3-Star Hotel & 250-Seat Conference Hall | WhatsApp: `+237 6 73 22 37 27` · Email: `etapalacehotel@ymail.com` | https://eta-palace-hotel-buea.vercel.app | 150,000 XAF |
+| 8 | **Kumba** | **Ejed Medical Foundation (Clinic & EHIMBS)** | Private Clinic & MINESUP HND Institute | WhatsApp: `+237 6 77 75 35 70` · Email: `ejedmedical@gmail.com` | https://ejed-medical-kumba.vercel.app | 150,000 XAF |
+| 9 | **Douala** | **Mega Gym Fitness** | Premium Technogym Club & 2 Hammams (Bonamoussadi) | WhatsApp: `+237 6 91 30 00 00` (Founder: Clauvis Kontcheu Mofang) | https://mega-gym-fitness-douala.vercel.app | 150,000 XAF |
 
 ---
 

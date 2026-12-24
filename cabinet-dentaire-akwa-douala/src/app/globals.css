@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-porcelain: #FAFBFC;
+  --color-eucalyptus: #ECF5F3;
+  --color-eucalyptus-line: #D4E7E3;
+  --color-teal-clinical: #0E6B6B;
+  --color-teal-deep: #094E4E;
+  --color-slate-deep: #13222E;
+  --color-slate-muted: #4E606E;
+  --color-champagne: #B79056;
+  --color-champagne-soft: #FBF6EE;
+  --color-urgent: #B8383B;
+  --color-urgent-soft: #FDF2F2;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FAFBFC;
+  color: #13222E;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #FAFBFC;
+  color: #13222E;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+}
+
+/* Subtle architectural grid background for clinical cards */
+.clinical-hairline {
+  border-color: rgba(19, 34, 46, 0.08);
+}
+
+/* Refined focus outlines */
+:focus-visible {
+  outline: 2px solid #0E6B6B;
+  outline-offset: 2px;
+}
