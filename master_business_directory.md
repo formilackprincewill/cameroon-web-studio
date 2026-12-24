@@ -30,8 +30,18 @@
 | # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
 |---|---|---|---|---|---|---|
 | 7 | **Buea** | **Eta Palace Hotel (EPH)** | 3-Star Hotel & 250-Seat Conference Hall | WhatsApp: `+237 6 73 22 37 27` · Email: `etapalacehotel@ymail.com` | https://eta-palace-hotel-buea.vercel.app | 150,000 XAF |
-| 8 | **Kumba** | **Ejed Medical Foundation (Clinic & EHIMBS)** | Private Clinic & MINESUP HND Institute | WhatsApp: `+237 6 77 75 35 70` · Email: `ejedmedical@gmail.com` | https://ejed-medical-kumba.vercel.app | 150,000 XAF |
+| 8 | **Kumba** | **Ejed Medical Foundation (Clinic & EHIMBS)** | Private Clinic & MINESUP HND Institute | WhatsApp: `+237 6 51 27 71 15` · Email: `ejedmedical@gmail.com` | https://ejed-medical-kumba.vercel.app | 150,000 XAF |
 | 9 | **Douala** | **Mega Gym Fitness** | Premium Technogym Club & 2 Hammams (Bonamoussadi) | WhatsApp: `+237 6 91 30 00 00` (Founder: Clauvis Kontcheu Mofang) | https://mega-gym-fitness-douala.vercel.app | 150,000 XAF |
+
+---
+
+## Batch 4 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 10 | **Buea** | **Rovie Estates Apart Hotel** | 4.3★ Furnished Serviced Apartments (Molyko) | WhatsApp: `+237 6 77 13 63 30` · Email: `changmonjah@yahoo.fr` | https://rovie-estates-buea.vercel.app | 150,000 XAF |
+| 11 | **Kumba** | **Ngassa Supermarket** | Supermarket, Bakery, Restaurant & Catering | WhatsApp: `+237 6 79 95 39 00` · Email: `supermarketngassa@gmail.com` | https://ngassa-supermarket-kumba.vercel.app | 100,000 XAF |
+| 12 | **Douala** | **Cabinet Dentaire d'Akwa (Dr Tatiana Tayou)** | 4.7★ Private Family & Pediatric Dental Clinic | WhatsApp: `+237 6 98 45 18 58` · Alt: `+237 6 99 92 90 13` | https://cabinet-dentaire-akwa-douala.vercel.app | 150,000 XAF |
 
 ---
 
