@@ -79,9 +79,29 @@
 
 | # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
 |---|---|---|---|---|---|---|
-| 22 | **Buea** | **Klass Chill** | 4.7★ Grill, Cocktail Bar, VR & Karaoke (Molyko) | WhatsApp: `+237 6 53 23 85 44` | https://klass-chill-buea.vercel.app | 85,000 XAF |
+| 22 | **Buea** | **Klass Chill** | 4.7★ Grill, Cocktail Bar, VR & Karaoke (Molyko) | WhatsApp: `+237 6 53 23 85 44` / `+237 6 54 85 50 07` | https://klass-chill-buea.vercel.app | 85,000 XAF |
 | 23 | **Kumba** | **Marcklords Hotel** | Central Hotel, Elevator, Cabaret & Conference Hall | WhatsApp: `+237 6 71 44 88 78` | https://marcklords-hotel-kumba.vercel.app | 120,000 XAF |
-| 24 | **Douala** | **Hôtel La Principauté Bonapriso** | 3.9★ Boutique Hotel near Douala Airport (DLA) | WhatsApp: `+237 6 50 23 57 70` | https://hotel-principaute-douala.vercel.app | 150,000 XAF |
+| 24 | **Douala** | **Hôtel La Principauté Bonapriso** | 3.9★ Boutique Hotel near Douala Airport (DLA) | WhatsApp: `+237 6 50 23 57 70` / `+237 6 76 99 12 75` | https://hotel-principaute-douala.vercel.app | 150,000 XAF |
+
+---
+
+## Batch 9 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 25 | **Buea** | **Midas Touch Optic Center** | Eye Care & Optical Clinic (Malingo St, Molyko) | WhatsApp: `+237 6 78 90 89 62` / `+237 6 50 80 19 91` | https://midas-touch-buea.vercel.app | 85,000 XAF |
+| 26 | **Kumba** | **Rising Star Academy** | Private School & Admissions Portal (Barombi-Kang) | WhatsApp: `+237 6 77 75 91 49` / `+237 6 77 73 64 30` | https://rising-star-kumba.vercel.app | 100,000 XAF |
+| 27 | **Douala** | **Reine Blanche Officiel** | Beauty Spa, Cosmetics & Training (Akwa) | WhatsApp: `+237 6 99 60 59 29` | https://reine-blanche-douala.vercel.app | 120,000 XAF |
+
+---
+
+## Batch 10 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 28 | **Buea** | **Banaah Beauty Lounge** | Hair, Nails & Beauty Salon (Molyko) | WhatsApp: `+237 6 55 75 24 59` / `+237 6 55 88 55 32` | https://banaah-beauty-buea.vercel.app | 75,000 XAF |
+| 29 | **Kumba** | **Garden Park Restaurant** | Dining, Takeaway & Events (Beside Post Office) | WhatsApp: `+237 6 74 78 85 11` | https://garden-park-kumba.vercel.app | 65,000 XAF |
+| 30 | **Douala** | **L'Ethnic Restaurant** | 4.3★ Fine Cameroonian & African Dining (Bonapriso) | WhatsApp: `+237 6 58 03 83 79` / `+237 6 71 25 91 54` | https://lethnic-restaurant-douala.vercel.app | 150,000 XAF |
 
 ---
 
