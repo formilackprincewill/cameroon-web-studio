@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --bg-alabaster: #FAF8F5;
+  --bg-ivory: #F2EDE6;
+  --sage-deep: #233D38;
+  --sage-darker: #182C28;
+  --rose-champagne: #C99A86;
+  --espresso-ink: #1F1C1A;
+  --muted-taupe: #6B625C;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-alabaster);
+    color: var(--espresso-ink);
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  body {
+    background-color: var(--bg-alabaster);
+    color: var(--espresso-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  }
+}
+
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+}
+
+.font-sans-clean {
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}

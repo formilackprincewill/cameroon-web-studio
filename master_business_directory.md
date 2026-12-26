@@ -105,6 +105,36 @@
 
 ---
 
+## Batch 11 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 31 | **Buea** | **LA CENA Restaurant & Lounge** | Evening Dining & Cocktail Lounge (Molyko) | WhatsApp: `+237 6 76 28 32 47` | https://la-cena-buea.vercel.app | 85,000 XAF |
+| 32 | **Kumba** | **Platinum Snack Bar & VIP Lounge** | Charcoal Grill, Cocktails & VIP Booths (Sata St) | WhatsApp: `+237 6 54 72 48 51` | https://platinum-lounge-kumba.vercel.app | 75,000 XAF |
+| 33 | **Douala** | **Le Glacier Moderne (LGM)** | Iconic 3-Branch Gelateria, Patisserie & Café | WhatsApp: `+237 6 96 75 15 75` / `+237 6 80 00 07 00` | https://le-glacier-moderne-douala.vercel.app | 150,000 XAF |
+
+---
+
+## Batch 12 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 34 | **Buea** | **Pharmacie Mount Zion** | Community Pharmacy & Consultations (Dr. Ottu Ayuk Samuel) | WhatsApp: `+237 6 77 16 88 28` | https://pharmacie-mount-zion-buea.vercel.app | 95,000 XAF |
+| 35 | **Kumba** | **Kanton Hotel (K-Town Hotel)** | Central Business & Family Hotel (90+ Reviews) | WhatsApp: `+237 6 77 68 30 78` | https://kanton-hotel-kumba.vercel.app | 120,000 XAF |
+| 36 | **Douala** | **Restaurant Le Paradise** | Gastronomy & Terrace Dining (520 Rue Tokoto, Bonapriso) | WhatsApp: `+237 6 96 56 41 84` / `+237 6 75 60 28 88` | https://restaurant-le-paradise-douala.vercel.app | 120,000 XAF |
+
+---
+
+## Batch 13 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 37 | **Buea** | **Dolly Fast Food** | 4.5★ Fast Food, Shawarma & Delivery (Malingo St) | WhatsApp: `+237 6 78 14 06 82` | https://dolly-fast-food-buea.vercel.app | 75,000 XAF |
+| 38 | **Kumba** | **Pharmacie Fiango** | Neighborhood Pharmacy & Care (Bai Bikom, Fiango) | WhatsApp: `+237 6 77 77 78 84` | https://pharmacie-fiango-kumba.vercel.app | 85,000 XAF |
+| 39 | **Douala** | **BOON Med Spa** | 4.4★ Luxury Medical Aesthetics & Spa (Rue Tokoto, Bonapriso) | WhatsApp: `+237 6 97 80 76 54` | https://boon-med-spa-douala.vercel.app | 150,000 XAF |
+
+---
+
 ## Complete Backlog by City
 
 ### Buea (Remaining 12 Verified Leads)

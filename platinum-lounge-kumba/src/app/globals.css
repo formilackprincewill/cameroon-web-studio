@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #090B10;
+  --color-slate-deep: #131722;
+  --color-slate-card: #181E2C;
+  --color-platinum: #E2E8F0;
+  --color-platinum-muted: #94A3B8;
+  --color-gold: #EAB308;
+  --color-gold-bright: #FACC15;
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #090B10;
+  color: #E2E8F0;
+}
+
+body {
+  background-color: #090B10;
+  color: #E2E8F0;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Syne", ui-sans-serif, system-ui, sans-serif;
+}
+
+.platinum-glass {
+  background: linear-gradient(
+    135deg,
+    rgba(19, 23, 34, 0.88) 0%,
+    rgba(9, 11, 16, 0.94) 100%
+  );
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(226, 232, 240, 0.1);
+}
+
+.gold-glow {
+  box-shadow: 0 0 36px -6px rgba(234, 179, 8, 0.35);
+}
+
+.platinum-sheen {
+  background: linear-gradient(
+    115deg,
+    #f8fafc 0%,
+    #cbd5e1 35%,
+    #eab308 68%,
+    #f8fafc 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090B10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #242B3D;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #EAB308;
+}

@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #0D0A0B;
+  --color-obsidian-soft: #161113;
+  --color-obsidian-card: #1C1518;
+  --color-gold: #D4A359;
+  --color-gold-light: #E8C78B;
+  --color-ember: #C85A32;
+  --color-ivory: #FAF6F0;
+  --color-sand: #B9AEA0;
+
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0D0A0B;
+  color: #FAF6F0;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #0D0A0B;
+  color: #FAF6F0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-editorial {
+  font-family: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+}
+
+/* Custom subtle gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0D0A0B;
+}
+::-webkit-scrollbar-thumb {
+  background: #2C2225;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4A359;
+}
+
+/* Luxury gold hairline divider */
+.gold-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 163, 89, 0.55) 50%,
+    transparent 100%
+  );
+}

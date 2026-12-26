@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-pharmacy-teal: #0D4F4F;
+  --color-pharmacy-teal-dark: #083737;
+  --color-pharmacy-ivory: #F9FBF9;
+  --color-pharmacy-green: #16A34A;
+  --color-pharmacy-charcoal: #111827;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F9FBF9;
+  color: #111827;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: "Lora", Georgia, "Times New Roman", serif;
+}
