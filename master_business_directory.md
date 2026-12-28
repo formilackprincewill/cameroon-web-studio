@@ -160,7 +160,7 @@
 | # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
 |---|---|---|---|---|---|---|
 | 46 | **Kumba** | **Shamrock Hotel** | Boutique Hotel, AC Suites, Restaurant & Bar (Kumba) | WhatsApp: `+237 6 81 13 49 63` | https://shamrock-hotel-kumba.vercel.app | 110,000 XAF |
-| 47 | **Kumba** | **Central Pharmacy Kumba** | Central Community Pharmacy & Health Screening (BP 215) | WhatsApp: `+237 6 74 38 80 94` | https://central-pharmacy-kumba.vercel.app | 85,000 XAF |
+| 47 | **Kumba** | **Central Pharmacy Kumba** | Central Community Pharmacy & Health Screening (BP 215) | *(Outdated directory number — removed)* | *(Removed)* | — |
 | 48 | **Kumba** | **Kumba City Pharmacy** | Campus & Community Pharmacy (Near HTTTC Baduma) | Landline: `+237 2 33 35 45 82` | https://kumba-city-pharmacy-kumba.vercel.app | 85,000 XAF |
 
 ---
