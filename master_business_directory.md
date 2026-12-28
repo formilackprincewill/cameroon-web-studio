@@ -71,7 +71,7 @@
 |---|---|---|---|---|---|---|
 | 19 | **Buea** | **St. Pius Dental Clinic** | Private Dental Clinic (Mayor's Street, Molyko) | WhatsApp: `+237 6 75 45 55 99` · Email: `snkafuarnold11@gmail.com` | https://st-pius-dental-buea.vercel.app | 100,000 XAF |
 | 20 | **Kumba** | **Charvic Luxury Hotel** | 4.0★ Luxury Hotel, Pools, Spa & VIP Suites | Email: `charvicluxuryhotel@gmail.com` | https://charvic-hotel-kumba.vercel.app | 150,000 XAF |
-| 21 | **Douala** | **Cabinet Dentaire Dr Myriam Masso** | Executive Dental Clinic (Bonanjo) | WhatsApp: `+237 6 97 53 37 61` · Email: `cdmasso@yahoo.fr` | https://cabinet-masso-douala.vercel.app | 150,000 XAF |
+| 21 | **Douala** | **Cabinet Dentaire Dr Myriam Masso** | Executive Dental Clinic (Bonanjo) | WhatsApp: `+237 6 97 53 37 61` · Email: `cdmasso@yahoo.fr` | *(Removed at client request)* | — |
 
 ---
 
@@ -132,6 +132,36 @@
 | 37 | **Buea** | **Dolly Fast Food** | 4.5★ Fast Food, Shawarma & Delivery (Malingo St) | WhatsApp: `+237 6 78 14 06 82` | https://dolly-fast-food-buea.vercel.app | 75,000 XAF |
 | 38 | **Kumba** | **Pharmacie Fiango** | Neighborhood Pharmacy & Care (Bai Bikom, Fiango) | WhatsApp: `+237 6 77 77 78 84` | https://pharmacie-fiango-kumba.vercel.app | 85,000 XAF |
 | 39 | **Douala** | **BOON Med Spa** | 4.4★ Luxury Medical Aesthetics & Spa (Rue Tokoto, Bonapriso) | WhatsApp: `+237 6 97 80 76 54` | https://boon-med-spa-douala.vercel.app | 150,000 XAF |
+
+---
+
+## Batch 14 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 40 | **Buea** | **C$K Pastries** | Custom Cakes, Cupcakes & Pastries (Molyko) | WhatsApp: `+237 6 83 78 40 27` | https://ck-pastries-buea.vercel.app | 65,000 XAF |
+| 41 | **Kumba** | **Kumba Foods & Services Ltd** | Agro-Food Supply, Provisions & Diaspora Packs | WhatsApp: `+237 6 93 44 40 44` · Email: `kumbafs@protonmail.com` | https://kumba-foods-kumba.vercel.app | 85,000 XAF |
+| 42 | **Douala** | **Chill and Grill Douala** | Charcoal Grill, Braised Fish & Afterwork Terrace (Bonamoussadi) | WhatsApp: `+237 6 59 02 10 97` | https://chill-and-grill-douala.vercel.app | 110,000 XAF |
+
+---
+
+## Batch 15 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 43 | **Buea** | **Kays Beauty Spa** | Day Spa, Facials, Massages & Beauty Lounge (Checkpoint Molyko) | WhatsApp: `+237 6 82 13 11 37` | https://kays-beauty-spa-buea.vercel.app | 75,000 XAF |
+| 44 | **Kumba** | **TFC Restaurant & Bar Kosala** | Crispy Chicken, Grills & Bar (Kosala 3, Pa Mbunda Junction) | WhatsApp: `+237 6 75 12 60 64` | https://tfc-restaurant-kumba.vercel.app | 70,000 XAF |
+| 45 | **Douala** | **Gracia's Auto** | Executive Car Rental, VIP Chauffeur & DLA Airport Transfers (Bonapriso) | WhatsApp: `+237 6 78 03 92 41` | https://gracias-auto-douala.vercel.app | 140,000 XAF |
+
+---
+
+## Batch 16 — LIVE ON VERCEL (3/3 Deployed & Verified)
+
+| # | City | Business Name | Category | Verified Contact | Live Production URL | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 46 | **Kumba** | **Shamrock Hotel** | Boutique Hotel, AC Suites, Restaurant & Bar (Kumba) | WhatsApp: `+237 6 81 13 49 63` | https://shamrock-hotel-kumba.vercel.app | 110,000 XAF |
+| 47 | **Kumba** | **Central Pharmacy Kumba** | Central Community Pharmacy & Health Screening (BP 215) | WhatsApp: `+237 6 74 38 80 94` | https://central-pharmacy-kumba.vercel.app | 85,000 XAF |
+| 48 | **Kumba** | **Kumba City Pharmacy** | Campus & Community Pharmacy (Near HTTTC Baduma) | Landline: `+237 2 33 35 45 82` | https://kumba-city-pharmacy-kumba.vercel.app | 85,000 XAF |
 
 ---
 
