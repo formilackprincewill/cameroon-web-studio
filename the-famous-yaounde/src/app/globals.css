@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-velvet: #0e0c0b;
+  --color-velvet-elevated: #171312;
+  --color-velvet-card: #1e1816;
+  --color-gold: #d4af37;
+  --color-gold-soft: #e6c96e;
+  --color-bordeaux: #7a1e2e;
+  --color-bordeaux-deep: #53121e;
+  --color-alabaster: #faf7f2;
+  --color-alabaster-muted: #d6cdc0;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0e0c0b;
+  color: #faf7f2;
+}
+
+body {
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #0e0c0b;
+  color: #faf7f2;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-editorial {
+  font-family: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+}
+
+::selection {
+  background-color: #7a1e2e;
+  color: #faf7f2;
+}
+
+/* Custom subtle gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0e0c0b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a2d24;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}

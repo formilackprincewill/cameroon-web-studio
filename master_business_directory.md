@@ -165,6 +165,38 @@
 
 ---
 
+## Wave 2 — Fresh Verified Pipeline (12 High-Ticket Leads: Buea, Douala, Yaoundé & Limbe)
+
+### Batch 17 — Queued (Hospitality & Real Estate)
+| # | City | Business Name | Category | Verified Contact | Current Web Status | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 49 | **Buea** | **iCreate Properties & Car Rentals** | Real Estate, Housing & Car Rentals (Molyko–Buea Town Rd) | WhatsApp (`wa.me`): `+237 6 74 15 74 30` | `wa.me` only, no website | 120,000 XAF |
+| 50 | **Douala** | **Hotel Zetta Douala** | Boutique Hotel, Restaurant & Lounge (Makepe) | WhatsApp: `+237 6 95 66 22 58` / `+237 6 53 38 94 15` | Directories only, no website | 150,000 XAF |
+| 51 | **Yaoundé** | **Résidence Massou Bastos Golf** | 4★ Aparthotel, Pool, Restaurant & Spa (Bastos-Golf) | WhatsApp: `+237 6 99 38 10 91` | Facebook/IG/OTAs only | 180,000 XAF |
+
+### Batch 18 — Queued (Fine Dining & Auto Rentals)
+| # | City | Business Name | Category | Verified Contact | Current Web Status | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 52 | **Buea** | **ZeeGo Transport & Rentals** | Car Rentals & Executive Transport (Mayor St, Molyko) | WhatsApp: `+237 6 78 20 00 00` / `+237 6 51 64 56 86` | Directory only, no website | 110,000 XAF |
+| 53 | **Douala** | **Level Rental Cars** | Luxury Chauffeur & DLA Airport Transfers (Bonamoussadi) | Email: `levelrentalcars@gmail.com` | Directory only, no website | 140,000 XAF |
+| 54 | **Yaoundé** | **The Famous Restaurant & Lounge** | Upscale Fine Dining, Wine Bar & Terrace (Bastos) | WhatsApp: `+237 6 56 89 80 01` | Social/directories only | 150,000 XAF |
+
+### Batch 19 — Queued (Hotels & Poolside Dining)
+| # | City | Business Name | Category | Verified Contact | Current Web Status | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 55 | **Buea** | **Sky Blue Guest House** | Family Guesthouse & Spa (Bokwai Garage Junction) | WhatsApp: `+237 6 81 56 47 66` | Booking.com / Google Hotels only | 100,000 XAF |
+| 56 | **Douala** | **Makepe Palace Hotel** | Hotel, Outdoor Pool, Bar & Restaurant (Rhône Poulenc) | WhatsApp: `+237 6 97 14 80 32` | Google Hotels only, no website | 150,000 XAF |
+| 57 | **Yaoundé** | **Cosy Pool Restaurant & Lounge** | Intimate Villa Poolside Dining & Lounge (Bastos) | WhatsApp: `+237 6 98 90 99 48` | Social/directories only | 140,000 XAF |
+
+### Batch 20 — Queued (Auto, Medical & Lounges)
+| # | City | Business Name | Category | Verified Contact | Current Web Status | Est. Package Value (XAF) |
+|---|---|---|---|---|---|---|
+| 58 | **Buea** | **Miky Auto** | Car Dealership & Auto Sales (Buea) | WhatsApp (`wa.me`): `+237 6 53 76 18 08` | `wa.me` only, no website | 120,000 XAF |
+| 59 | **Limbe** | **Hillcrest Group Clinic** | Private Medical Clinic (Limbe) | WhatsApp: `+237 6 79 82 18 36` / `+237 6 53 86 03 61` | Directory only, no website | 130,000 XAF |
+| 60 | **Douala** | **The Seven Restaurant & Lounge** | Upscale Dining & Lounge (Rond-Point Maetur, Bonamoussadi) | WhatsApp: `+237 6 51 23 23 97` | Social/directories only | 120,000 XAF |
+
+---
+
 ## Complete Backlog by City
 
 ### Buea (Remaining 12 Verified Leads)
