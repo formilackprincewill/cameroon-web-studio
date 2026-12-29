@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-velvet: #0b0a0e;
+  --color-velvet-soft: #131118;
+  --color-velvet-card: #191620;
+  --color-gold: #d4af37;
+  --color-gold-light: #ebcf70;
+  --color-amber-glow: #d97706;
+  --color-ivory: #faf8f5;
+  --color-stone-muted: #b6aea0;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0b0a0e;
+  color: #faf8f5;
+}
+
+body {
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #0b0a0e;
+  color: #faf8f5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-editorial {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.gold-hairline {
+  border-color: rgba(212, 175, 55, 0.22);
+}
+
+.velvet-glass {
+  background: rgba(19, 17, 24, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(120deg, #faf8f5 0%, #ebcf70 42%, #d4af37 78%, #d97706 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.85) sepia(0.4) saturate(2) hue-rotate(10deg);
+  cursor: pointer;
+}
