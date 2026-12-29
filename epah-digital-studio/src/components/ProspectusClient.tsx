@@ -581,6 +581,61 @@ export default function ProspectusClient() {
                 </div>
               </div>
             </div>
+
+            {/* Optional Monthly Maintenance & Growth Retainers */}
+            <div className="print-avoid-break mt-6 rounded-sm border border-[#E5E7EB] bg-[#F3F1EC]/70 p-6 sm:p-7">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <span className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#0F6E56]">
+                    {lang === "fr" ? "Options Facultatives · Sans Engagement" : "Optional Add-Ons · Cancel Anytime"}
+                  </span>
+                  <h3 className="mt-1 font-editorial text-xl font-semibold text-[#0B1320]">
+                    {lang === "fr"
+                      ? "Forfaits Maintenance & Croissance Mensuelle"
+                      : "Monthly Maintenance & VIP Growth Retainers"}
+                  </h3>
+                </div>
+                <span className="text-xs font-medium text-[#4B5563]">
+                  {lang === "fr"
+                    ? "L'hébergement reste toujours à 0 XAF/mois"
+                    : "Standard cloud hosting always stays 0 XAF/mo"}
+                </span>
+              </div>
+
+              <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
+                <div className="rounded-sm border border-[#E5E7EB] bg-white p-5">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <h4 className="font-editorial text-lg font-semibold text-[#0B1320]">
+                      {lang === "fr" ? "Plan Sérénité" : "Care & Updates Plan"}
+                    </h4>
+                    <span className="font-editorial text-lg font-semibold text-[#0F6E56]">
+                      {lang === "fr" ? "15 000 XAF / mois" : "15,000 XAF / mo"}
+                    </span>
+                  </div>
+                  <p className="mt-2 text-xs leading-relaxed text-[#4B5563]">
+                    {lang === "fr"
+                      ? "Jusqu'à 4 mises à jour mensuelles par WhatsApp (photos, tarifs, menus, horaires), surveillance SSL et support prioritaire."
+                      : "Up to 4 monthly updates via WhatsApp (photos, prices, menus, hours), uptime & SSL monitoring, and priority WhatsApp support."}
+                  </p>
+                </div>
+
+                <div className="rounded-sm border border-[#B8924A]/50 bg-white p-5">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <h4 className="font-editorial text-lg font-semibold text-[#0B1320]">
+                      {lang === "fr" ? "Plan Croissance VIP" : "VIP Growth & SEO Plan"}
+                    </h4>
+                    <span className="font-editorial text-lg font-semibold text-[#B8924A]">
+                      {lang === "fr" ? "25 000 XAF / mois" : "25,000 XAF / mo"}
+                    </span>
+                  </div>
+                  <p className="mt-2 text-xs leading-relaxed text-[#4B5563]">
+                    {lang === "fr"
+                      ? "Tout du Plan Sérénité + optimisation Google Maps / Google Business Profile, bannières promotionnelles saisonnières et rapport mensuel des réservations."
+                      : "Everything in Care Plan + Google Maps & Business Profile SEO optimization, seasonal promo banners, and monthly booking & lead summary."}
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 

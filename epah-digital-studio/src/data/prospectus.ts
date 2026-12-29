@@ -181,7 +181,7 @@ export const PROSPECTUS: Record<Lang, ProspectusContent> = {
       primaryCta: "Discuter de votre projet",
       secondaryCta: "Télécharger / Imprimer en PDF",
       metrics: [
-        { value: "45+", label: "Plateformes Livrées" },
+        { value: "58+", label: "Plateformes Livrées" },
         { value: "48h – 72h", label: "Mise en Ligne" },
         { value: "0 XAF/mois", label: "Hébergement Cloud" },
         { value: "100%", label: "Propriété Client" },
@@ -382,7 +382,7 @@ export const PROSPECTUS: Record<Lang, ProspectusContent> = {
       paymentTermsTitle: "Modalités de règlement claires et équilibrées",
       paymentTermsBody:
         "50 % au démarrage du projet · 50 % uniquement après validation finale de la plateforme par vos soins.",
-      paymentMethods: ["MTN Mobile Money", "Orange Money", "Virement Bancaire"],
+      paymentMethods: ["MTN Mobile Money", "Orange Money", "Virement Bancaire", "TapTap Send / Sendwave (Diaspora)"],
     },
     process: {
       index: "04",
@@ -568,7 +568,7 @@ export const PROSPECTUS: Record<Lang, ProspectusContent> = {
       primaryCta: "Discuss Your Project",
       secondaryCta: "Download / Print PDF",
       metrics: [
-        { value: "45+", label: "Platforms Delivered" },
+        { value: "58+", label: "Platforms Delivered" },
         { value: "48h – 72h", label: "Go-Live Turnaround" },
         { value: "0 XAF/mo", label: "Cloud Hosting" },
         { value: "100%", label: "Client Ownership" },
@@ -769,7 +769,7 @@ export const PROSPECTUS: Record<Lang, ProspectusContent> = {
       paymentTermsTitle: "Clear, balanced payment terms",
       paymentTermsBody:
         "50% upon project kickoff · 50% only upon your final review and approval of the finished platform.",
-      paymentMethods: ["MTN Mobile Money", "Orange Money", "Bank Transfer"],
+      paymentMethods: ["MTN Mobile Money", "Orange Money", "Bank Transfer", "TapTap Send / Sendwave (Diaspora)"],
     },
     process: {
       index: "04",
