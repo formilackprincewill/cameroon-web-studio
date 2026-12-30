@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-obsidian: #09090D;
+  --color-obsidian-soft: #12121A;
+  --color-obsidian-card: #161620;
+  --color-amber-gold: #EAB308;
+  --color-crimson-velvet: #9F1239;
+  --color-alabaster: #FAF9F6;
+}
+
+@layer base {
+  html {
+    background-color: #09090d;
+    color: #faf9f6;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272736;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #eab308;
+}
+
+.gold-shimmer {
+  background: linear-gradient(
+    110deg,
+    #eab308 0%,
+    #fde047 45%,
+    #d97706 75%,
+    #eab308 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
