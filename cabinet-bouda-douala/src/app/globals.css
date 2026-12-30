@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --bg-alabaster: #F8FAFC;
+  --navy-akwa: #0B1F3A;
+  --teal-surgical: #0D9488;
+  --champagne-accent: #C9A46C;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-alabaster);
+    color: var(--navy-akwa);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+      sans-serif;
+  }
+
+  body {
+    background-color: var(--bg-alabaster);
+    color: var(--navy-akwa);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-editorial {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+}
+
+.font-sans-medical {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
