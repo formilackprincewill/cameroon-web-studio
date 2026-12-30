@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #080B14;
+  --color-obsidian-soft: #0F1526;
+  --color-obsidian-card: #12192E;
+  --color-ice: #E2E8F0;
+  --color-champagne: #D4AF37;
+  --color-sapphire: #2563EB;
+  --font-display: "Syne", sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #080B14;
+  color: #E2E8F0;
+}
+
+body {
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  background-color: #080B14;
+  color: #E2E8F0;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: "Syne", sans-serif;
+}
+
+.crystal-surface {
+  background: linear-gradient(
+    145deg,
+    rgba(19, 26, 48, 0.85) 0%,
+    rgba(10, 14, 26, 0.92) 100%
+  );
+  border: 1px solid rgba(226, 232, 240, 0.1);
+  backdrop-filter: blur(16px);
+}
+
+.crystal-glow-sapphire {
+  background: radial-gradient(
+    circle at center,
+    rgba(37, 99, 235, 0.22) 0%,
+    rgba(37, 99, 235, 0) 70%
+  );
+}
+
+.crystal-glow-gold {
+  background: radial-gradient(
+    circle at center,
+    rgba(212, 175, 55, 0.16) 0%,
+    rgba(212, 175, 55, 0) 70%
+  );
+}
