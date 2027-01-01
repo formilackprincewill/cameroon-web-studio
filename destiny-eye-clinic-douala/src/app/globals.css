@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-optic-white: #F9FAFB;
+  --color-cobalt: #0C1B33;
+  --color-cobalt-soft: #162B4D;
+  --color-azure: #0284C7;
+  --color-azure-dark: #0369A1;
+  --color-amber-accent: #D97706;
+  --color-amber-soft: #FEF3C7;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F9FAFB;
+  color: #0C1B33;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F9FAFB;
+  color: #0C1B33;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.optic-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(12, 27, 51, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(12, 27, 51, 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.lens-ring {
+  box-shadow:
+    0 0 0 1px rgba(2, 132, 199, 0.14),
+    0 18px 45px -18px rgba(12, 27, 51, 0.16);
+}

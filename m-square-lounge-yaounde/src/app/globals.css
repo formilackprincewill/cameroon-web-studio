@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-obsidian: #0b0d12;
+  --color-velvet: #141821;
+  --color-champagne: #d4af37;
+  --color-cognac: #b45309;
+  --color-ivory: #f8f5ee;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0b0d12;
+  color: #f8f5ee;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0b0d12;
+  color: #f8f5ee;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.gold-shimmer {
+  background: linear-gradient(120deg, #f5e2a8 0%, #d4af37 48%, #b45309 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.luxury-card {
+  background: linear-gradient(
+    180deg,
+    rgba(20, 24, 33, 0.94) 0%,
+    rgba(13, 16, 23, 0.96) 100%
+  );
+  border: 1px solid rgba(212, 175, 55, 0.16);
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.78);
+}
+
+.luxury-input {
+  background-color: rgba(11, 13, 18, 0.85);
+  border: 1px solid rgba(248, 245, 238, 0.14);
+  color: #f8f5ee;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.luxury-input:focus {
+  outline: none;
+  border-color: rgba(212, 175, 55, 0.75);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.14);
+}
+
+.luxury-input::placeholder {
+  color: rgba(248, 245, 238, 0.4);
+}
+
+/* Dark date/time picker icon contrast */
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.86) sepia(0.35) saturate(2.4) hue-rotate(10deg);
+  cursor: pointer;
+}
