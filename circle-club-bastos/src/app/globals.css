@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-midnight: #0a0d14;
+  --color-charcoal: #151a24;
+  --color-gold: #e5a93b;
+  --color-copper: #c2410c;
+  --color-cream: #f9f6f0;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-midnight: #0a0d14;
+  --bg-charcoal: #151a24;
+  --accent-gold: #e5a93b;
+  --accent-copper: #c2410c;
+  --text-cream: #f9f6f0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-midnight);
+  color: var(--text-cream);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-midnight);
+  color: var(--text-cream);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.velvet-card {
+  background: linear-gradient(
+    160deg,
+    rgba(21, 26, 36, 0.96) 0%,
+    rgba(13, 17, 25, 0.98) 100%
+  );
+  border: 1px solid rgba(229, 169, 59, 0.16);
+}
+
+.velvet-card-hover {
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.velvet-card-hover:hover {
+  border-color: rgba(229, 169, 59, 0.45);
+  box-shadow: 0 20px 48px -24px rgba(229, 169, 59, 0.22);
+}
+
+.gold-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(229, 169, 59, 0.5) 50%,
+    transparent 100%
+  );
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.85) sepia(0.35) saturate(2) hue-rotate(5deg);
+  cursor: pointer;
+}
