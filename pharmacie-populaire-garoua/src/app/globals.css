@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F8FAF9;
+  --color-emerald-deep: #064E3B;
+  --color-emerald-dark: #043629;
+  --color-teal-health: #0D9488;
+  --color-sahel-gold: #C59B5F;
+  --color-sahel-gold-soft: #F3EAD8;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F8FAF9;
+  color: #0F241D;
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-editorial {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.clinical-grid-bg {
+  background-image: radial-gradient(
+    rgba(6, 78, 59, 0.08) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+}
