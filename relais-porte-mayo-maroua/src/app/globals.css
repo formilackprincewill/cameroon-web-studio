@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-sand: #FAF6F0;
+  --color-sand-deep: #F2E9DC;
+  --color-sand-line: #E5D7C3;
+  --color-espresso: #231811;
+  --color-espresso-soft: #3B291D;
+  --color-ochre-muted: #6E5846;
+  --color-terracotta: #B45309;
+  --color-terracotta-dark: #92400E;
+  --color-terracotta-soft: #FEF3E2;
+  --color-gold: #D4A359;
+  --color-gold-soft: #FBF4E4;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FAF6F0;
+  color: #231811;
+}
+
+body {
+  background-color: #FAF6F0;
+  color: #231811;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+/* Subtle Sahelian sand-grain accent divider */
+.sahel-divider {
+  background: linear-gradient(
+    90deg,
+    rgba(212, 163, 89, 0) 0%,
+    rgba(212, 163, 89, 0.55) 50%,
+    rgba(212, 163, 89, 0) 100%
+  );
+  height: 1px;
+}
